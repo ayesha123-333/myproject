@@ -1,0 +1,325 @@
+:root {
+    --primary-purple: #9b51ff;
+    --dark-text: #1a1a1a;
+    --light-gray: #f8f9fa;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e2e8f0; /* Soft blue/grey background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    background: white;
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon {
+    background: var(--primary-purple);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 50%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.contact-btn {
+    background: var(--primary-purple);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text { flex: 1; position: relative; }
+
+.badge {
+    background: linear-gradient(to right, #ff00cc, #3333ff);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    position: absolute;
+    top: -60px;
+    left: -60px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #666;
+    max-width: 400px;
+    line-height: 1.6;
+}
+
+.say-hello {
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+    background: var(--light-gray);
+    padding: 20px;
+    border-radius: 15px;
+    width: fit-content;
+}
+
+.stat-item strong {
+    display: block;
+    font-size: 1.2rem;
+}
+/* about us section */
+.separator {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin: 80px 0;
+}
+
+.about-section {
+    padding-bottom: 60px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 20px 20px 0px var(--light-gray); /* Decorative offset shadow */
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--dark-text);
+}
+
+.about-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Skill Bars */
+.skills {
+    margin-top: 30px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: var(--primary-purple);
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
+
+/* services section  */
+/* Container & Header */
+.services-section {
+    padding: 60px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.sub-title {
+    color: var(--primary-purple);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.75rem;
+}
+
+/* Grid Layout */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* The Card Styling */
+.service-card {
+    background: #703e3e;
+    border-radius: 24px;
+    padding: 40px;
+    border: 1px solid #b85e5e;
+    position: relative;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    color: var(--primary-purple);
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.service-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: var(--dark-text);
+}
+
+.service-card p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Card Footer/Link */
+.card-footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: var(--primary-purple);
+}
+
+.arrow {
+    transition: transform 0.3s ease;
+}
+
+/* --- ANIMATION STATES --- */
+
+/* Initial hidden state for Scroll Reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+}
+
+/* Triggered by JS */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Hover Effects */
+.service-card:hover {
+    border-color: var(--primary-purple);
+    box-shadow: 0 25px 50px rgba(155, 81, 255, 0.1);
+    transform: translateY(-10px);
+}
+
+.service-card:hover .service-icon {
+    transform: rotate(15deg) scale(1.1);
+}
+
+.service-card:hover .arrow {
+    transform: translateX(8px);
+}
+
+/* Subtle background glow on hover */
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at top right, rgba(155, 81, 255, 0.05), transparent);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.service-card:hover::before {
+    opacity: 1;
+}
+/* TEMPORARY: Force cards to show for testing */
+.service-card {
+    opacity: 1 !important;
+    transform: none !important;
+    background: rgba(0, 110, 255, 0.404); /* If you see red boxes, the HTML is working! */
+}
